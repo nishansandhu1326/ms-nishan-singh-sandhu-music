@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://msnishansinghsandhumusic.pages.dev/sitemap.xml
