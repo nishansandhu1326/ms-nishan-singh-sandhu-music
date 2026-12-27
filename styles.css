@@ -58,3 +58,17 @@
  .brand-copy strong{font-size:9px;max-width:165px}
  .brand-copy small{font-size:6px;letter-spacing:.95px}
 }
+
+
+/* Portrait integration — original About and Artist sections only. */
+.intro-grid{grid-template-columns:.95fr 1.04fr .76fr;gap:clamp(24px,3.1vw,52px);align-items:center}
+.owner-portrait{margin:0;min-width:0;align-self:center}
+.owner-photo-frame{position:relative;aspect-ratio:828 / 720;overflow:hidden;border:1px solid rgba(0,0,0,.22);background:#c9c9c9}
+.owner-photo-frame img{position:absolute;top:0;left:0;width:100%;height:auto;display:block;transform:translateY(-21.6%);filter:none}
+.owner-portrait figcaption{font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase;color:#333;margin-top:12px;border-bottom:1px solid #aaa;padding-bottom:8px}
+.artist-brand-visual{padding:28px 38px 25px}
+.artist-photo-frame{width:min(100%,335px);aspect-ratio:5/8;overflow:hidden;border:1px solid rgba(255,255,255,.25);background:#1b1b1b}
+.artist-photo-frame img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 82%;filter:none}
+.artist-visual-caption{margin-top:18px;text-align:center;line-height:1.5}
+@media(max-width:1050px){.intro-grid{grid-template-columns:1fr 1fr;gap:32px}.owner-portrait{grid-column:1/-1;width:min(100%,320px);justify-self:center}.artist-brand-visual{padding:24px 28px}}
+@media(max-width:700px){.intro-grid{grid-template-columns:1fr;gap:28px}.owner-portrait{justify-self:start;width:min(100%,320px)}.artist-brand-visual{padding:25px 32px}.artist-photo-frame{width:min(100%,300px)}}
